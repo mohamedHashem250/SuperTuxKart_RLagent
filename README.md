@@ -1,6 +1,6 @@
 # SuperTuxKart RL
 
-**Introduction to Artificial Intelligence course project· Fall 26 **
+**Introduction to Artificial Intelligence course project· Fall 26**
 
 This project adapts the [original SuperTuxKart RL repository](https://github.com/h4tem/SuperTuxKart-RL) into a focused, visual three-kart racing demonstration. A reinforcement learning (RL) agent drives Tux against two computer-controlled opponents. The repository includes a pretrained policy for testing and a script for training a new policy.
 
